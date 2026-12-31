@@ -1,6 +1,6 @@
 ![image](https://github.com/Nandem1/Nandem1/assets/103139553/2920fdbe-fa23-4653-970c-80049e0feb0e)
 
-**Fullstack Dev · Building toward agentic architecture** · Coquimbo, Chile
+**Fullstack Dev · Building toward agentic architecture** · Coquimbo, Chile · [nndsk.dev](https://nndsk.dev)
 
 ---
 
@@ -22,7 +22,7 @@
 - Mercado House — internal ERP for a supermarket · invoices, expiration tracking, payroll, petty cash · Next.js · Express · PostgreSQL · FSD
 - Mercado House Mobile — companion app in progress · React Native
 - [ecoretirosrm.cl](https://www.ecoretirosrm.cl) — landing + backoffice for a debris removal startup · Next.js · Vercel · Google Tag Manager · Google Ads · Microsoft Clarity · Google Analytics
-- [nndsk-ro-launcher](https://github.com/Nandem1/nndsk-ro-launcher) — Linux launcher for Ragnarok Online · Tauri v2 · Rust · React · FSD
+- [nndsk-ro-launcher](https://github.com/Nandem1/nndsk-ro-launcher) — Linux launcher for Ragnarok Online · Rust · GPUI · [guide in Spanish](https://nndsk.dev/projects/nndsk-ro-launcher/)
 
 **Currently**
 
